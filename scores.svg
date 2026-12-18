@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="270"><rect width="100%" height="100%" fill="#102337"/><g fill="white" font-family="sans-serif" font-size="15"><text x="20" y="30">Macro F1  /  UPF group project  •  June 2026</text>
+<text x="20" y="70">Embedding nearest centroid</text><rect x="250" y="55" width="346.6" height="18" fill="#56d6bf"/><text x="635" y="70">0.6932</text>
+<text x="20" y="113">Financial classifier</text><rect x="250" y="98" width="342.75" height="18" fill="#56d6bf"/><text x="635" y="113">0.6855</text>
+<text x="20" y="156">TinyLlama zero-shot</text><rect x="250" y="141" width="291.85" height="18" fill="#56d6bf"/><text x="635" y="156">0.5837</text>
+<text x="20" y="199">Qwen few-shot</text><rect x="250" y="184" width="151.2" height="18" fill="#56d6bf"/><text x="635" y="199">0.3024</text>
+<text x="20" y="242">Majority baseline</text><rect x="250" y="227" width="83.35" height="18" fill="#56d6bf"/><text x="635" y="242">0.1667</text>
+</g></svg>

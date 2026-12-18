@@ -1,0 +1,6 @@
+model,accuracy,macro_f1
+Embedding nearest centroid,0.6933,0.6932
+Financial classifier,0.6867,0.6855
+TinyLlama zero-shot,0.6267,0.5837
+Qwen few-shot,0.3933,0.3024
+Majority baseline,0.3333,0.1667

@@ -1,0 +1,49 @@
+day,brand,topic,posts,complaints,negative_pct,prior_pct,change_pp,action
+2026-06-01,Atlas Demo,fees,10,2,20.0,,,Insufficient data
+2026-06-01,Atlas Demo,support,10,2,20.0,,,Insufficient data
+2026-06-01,Atlas Demo,withdrawals,10,2,20.0,,,Insufficient data
+2026-06-01,Birch Demo,fees,10,2,20.0,,,Insufficient data
+2026-06-01,Birch Demo,support,10,2,20.0,,,Insufficient data
+2026-06-01,Birch Demo,withdrawals,10,2,20.0,,,Insufficient data
+2026-06-02,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-02,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-02,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-02,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-02,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-02,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-03,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-04,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-05,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-06,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Atlas Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Atlas Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Atlas Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Birch Demo,fees,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Birch Demo,support,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-07,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Insufficient data
+2026-06-08,Atlas Demo,fees,10,2,20.0,20.0,0.0,Monitor
+2026-06-08,Atlas Demo,support,10,2,20.0,20.0,0.0,Monitor
+2026-06-08,Atlas Demo,withdrawals,10,7,70.0,20.0,50.0,Review
+2026-06-08,Birch Demo,fees,10,2,20.0,20.0,0.0,Monitor
+2026-06-08,Birch Demo,support,10,2,20.0,20.0,0.0,Monitor
+2026-06-08,Birch Demo,withdrawals,10,2,20.0,20.0,0.0,Monitor
