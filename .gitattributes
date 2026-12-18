@@ -1,3 +1,6 @@
 *.sql linguist-detectable=true linguist-language=SQL
 /results/dashboard.svg linguist-generated=true
 /docs/index.html linguist-generated=true
+
+# Keep hand-written view templates in diffs, outside the analysis language mix.
+/view.html linguist-detectable=false

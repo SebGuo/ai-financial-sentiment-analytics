@@ -92,3 +92,5 @@ This downloads [financial tweets](https://huggingface.co/datasets/zeroshot/twitt
 Based on a UPF Barcelona School of Management group assignment by Vanshika, Sebastian and Alban. historical.csv transcribes a saved June 9, 2026 presentation summary. The final notebook and original predictions were unavailable for verification. The Python and SQL here are a new implementation. The optional pilot has not been run and does not recreate the five original experiments.
 
 Before deployment, compare models on the same held-out items with natural class frequencies. Review bullish-to-bearish reversals separately, inspect ambiguous posts and measure CPU latency. No original posts, private links or teammates' code are distributed.
+
+GitHub language statistics exclude the dashboard template and generated HTML. The [template](view.html) and [Python build](dashboard.py) are available for inspection.
