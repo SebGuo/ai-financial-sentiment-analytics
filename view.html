@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feedback & sentiment | Sebastian Guo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#122e41;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.sg-links{background:#102938;color:white;font:600 13px/1.5 system-ui,sans-serif;border-bottom:1px solid #335361}.sg-links>div{box-sizing:border-box;max-width:1220px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}.sg-links a{color:#d5e5ea;text-decoration:none;letter-spacing:0;font:inherit}.sg-links a:first-child{margin-right:auto;letter-spacing:.08em;color:white}.sg-links a:hover,.sg-links a:focus-visible,.sg-links a[aria-current]{color:#79e7d2;text-decoration:underline;text-underline-offset:5px}@media(max-width:620px){.sg-links>div{padding:10px 14px;gap:9px 14px;font-size:12px}.sg-links a:first-child{width:100%}}
+main{max-width:1180px;margin:auto;padding:28px 24px}header,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,43px);letter-spacing:-.042em}h2{font-size:20px;letter-spacing:-.02em}
+a{color:#10665e;text-underline-offset:4px}small,.muted,footer{font-size:13px;color:#516779}small{font-weight:650;letter-spacing:.04em}
+section,article{background:white;border:1px solid #d6e2e7;border-radius:14px;padding:22px;margin-top:18px;min-width:0}
+label{color:#415566;font-size:13px}select{font:600 14px system-ui;color:#112e41;background:white;padding:9px;border-radius:7px;border:1px solid #b5c8cf;margin:4px}
+#stats,.split{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}strong{font-size:29px;font-weight:650;display:block;letter-spacing:-.04em}
+.split{grid-template-columns:1.55fr 1fr}.alert{background:#ffeadf;color:#913b11}.ok{background:#dbf4eb;color:#09645a}
+#chart{display:flex;gap:2%;align-items:end;height:200px;border-bottom:1px solid #afbec7;background:linear-gradient(to top,#eff3f5 1px,transparent 1px);background-size:100% 25%;margin:24px 0 42px}
+.day{flex:1;position:relative;text-align:center;border-radius:5px 5px 0 0;background:#158176}
+.day b,.day span{position:absolute;width:100%;left:0;font-size:12px}.day b{top:-21px}.day span{bottom:-25px}
+#reason{margin:15px 0}#compare{padding:10px 0;color:#116961;font-weight:600}
+.bar{display:grid;align-items:center;grid-template-columns:220px 1fr 65px;gap:16px;margin:12px 0}
+.track{height:13px;background:#edf2f4;border-radius:5px}.track i{display:block;background:#4b6b88;height:100%;border-radius:5px}.bar:first-child i{background:#0b8577}
+footer{padding:20px 0}#models{margin:20px 0}#controls{margin-top:22px}
+@media(max-width:800px){main{padding:16px}.split{display:block}#stats{grid-template-columns:1fr 1fr;gap:8px}article,section{padding:14px}strong{font-size:24px}.bar{grid-template-columns:116px 1fr 53px;font-size:13px;gap:8px}.day b,.day span{font-size:11px}}
+</style></head>
+<body><div class="sg-links" role="navigation" aria-label="Portfolio"><div><a href="https://github.com/SebGuo">SG &nbsp; / &nbsp; PORTFOLIO</a><a href="https://sebguo.github.io/exchange-growth-analytics/results/">Growth</a><a href="https://sebguo.github.io/event-commercial-analytics/">Events</a><a href="https://sebguo.github.io/ai-financial-sentiment-analytics/" aria-current="page">Applied AI</a><a href="https://sebguo.github.io/global-app-distribution-operations/">App rollout</a></div></div>
+<main><header><small>SEBASTIAN GUO &nbsp; / &nbsp; APPLIED AI</small><a href="https://github.com/SebGuo/ai-financial-sentiment-analytics">Source &amp; SQL ↗</a></header>
+<h1>Customer feedback &amp; sentiment</h1>
+<p>Identify a complaint spike, then compare five approaches to financial news classification.</p>
+<div class="row" id="controls"><div><h2>01 &nbsp; Complaint monitoring</h2><p class="muted">480 synthetic posts · 1–8 June 2026 · Two fictional platforms</p></div>
+<div><label>Platform <select id="brand"><option>Atlas Demo</option><option>Birch Demo</option></select></label>
+<label>Topic <select id="topic"><option value="withdrawals">Withdrawals</option><option value="fees">Fees</option><option value="support">Support</option></select></label></div></div>
+<div id="stats" aria-live="polite"></div>
+<div class="split"><section><h2>Negative share of posts</h2><div id="chart" role="img"></div>
+<p class="muted">Daily share, 0–100%. The last bar shows the review date. The baseline pools the previous seven days.</p></section>
+<section><h2>Operations decision</h2><p id="reason"></p><p id="compare"></p>
+<p class="muted">Review requires a full week with 70 prior posts, 10 today, at least five complaints and a rise of at least 20 percentage points.</p></section></div>
+<section><div class="row"><h2>02 &nbsp; Financial news benchmark</h2><label>Rank by <select id="score"><option value="macro_f1">Macro F1</option><option value="accuracy">Accuracy</option></select></label></div>
+<p class="muted">Historical UPF group assignment · Three market sentiment classes · Scores range from 0 to 1.</p>
+<div id="models"></div><p id="gap"></p></section>
+<footer>Complaint rates measure posts, not failed transactions. Model scores come from a separate academic exercise. The optional language model pilot has not been run. <a href="https://github.com/SebGuo/ai-financial-sentiment-analytics/blob/main/sql/monitor.sql">Review the alert rule ↗</a></footer>
+</main><script>
+const [signals,scores]=__PAYLOAD__;
+const get=id=>document.getElementById(id);
+function render(){
+ const brand=get('brand').value,topic=get('topic').value;
+ const series=signals.filter(x=>x.brand===brand&&x.topic===topic).sort((a,b)=>a.day.localeCompare(b.day));
+ const last=series.at(-1),peer=signals.find(x=>x.day===last.day&&x.topic===topic&&x.brand!==brand);
+ const baseline=series.slice(0,-1).reduce((a,r)=>a+Number(r.complaints),0);
+ const move=v=>(Number(v)>0?'+':'')+Number(v)+' pp';
+ const flagged=last.action==='Review';
+ get('stats').innerHTML=[['8 June',Number(last.negative_pct)+'%',last.complaints+' of '+last.posts+' posts'],['Prior week',Number(last.prior_pct)+'%',baseline+' of 70 posts'],['Change',move(last.change_pp),'Percentage points'],['Queue',last.action,brand]].map(([k,v,s],i)=>'<article class="'+(i===3?(flagged?'alert':'ok'):'')+'">'+k+'<strong>'+v+'</strong><span>'+s+'</span></article>').join('');
+ get('chart').setAttribute('aria-label',series.map(r=>r.day+' '+r.negative_pct+'%').join(', '));
+ get('chart').innerHTML=series.map((r,i)=>'<div class="day" style="height:'+r.negative_pct+'%;background:'+(i===7&&flagged?'#de6a36':'#158176')+'"><b>'+Number(r.negative_pct)+'%</b><span>'+Number(r.day.slice(-2))+' Jun</span></div>').join('');
+ get('reason').textContent=flagged?'Check for duplicate reports and compare complaint times with withdrawal logs before escalating.':'No alert for this platform and topic. Continue monitoring the next daily batch.';
+ get('compare').textContent=peer.brand+' · '+Number(peer.negative_pct)+'% negative ('+move(peer.change_pp)+' vs prior week).';
+ const metric=get('score').value,ranked=[...scores].sort((a,b)=>b[metric]-a[metric]);
+ get('models').innerHTML=ranked.map(m=>'<div class="bar">'+m.model+'<div class="track"><i style="width:'+100*m[metric]+'%"></i></div><b>'+m[metric]+'</b></div>').join('');
+ get('gap').textContent='The top two models differ by '+(ranked[0][metric]-ranked[1][metric]).toFixed(4)+' on '+(metric==='accuracy'?'accuracy':'macro F1')+'. Retest both on the same held-out items before choosing a model.';
+}
+document.querySelectorAll('select').forEach(el=>el.onchange=render);render();
+</script></body></html>

@@ -1,0 +1,22 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and test the public case
+        run: |
+          python monitor.py
+          python run.py
+          python -m unittest -v
+          python dashboard.py
+          git diff --exit-code -- docs/index.html

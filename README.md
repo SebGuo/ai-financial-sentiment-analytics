@@ -1,10 +1,14 @@
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **03** &nbsp; / &nbsp; Applied AI
+
 # Financial Sentiment & Customer Intelligence
 
-**Social listening for fintech operations and large language model (LLM) evaluation for financial news**
+**Customer feedback monitoring and large language model (LLM) evaluation for financial news**
 
-Sebastian Guo · Applied AI · Python · SQL · SQLite
+**[Live dashboard ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/)** · [Review queue](results/queue.csv) · [Model scores](historical.csv) · [SQL analysis](sql/monitor.sql)
 
-[Feedback dashboard](results/dashboard.svg) · [Review queue](results/queue.csv) · [Model comparison](scores.svg) · [SQL analysis](sql/monitor.sql)
+Which complaints should the operations team investigate first? How should a team choose a sentiment model for financial news?
+
+**Case scope** · 480 synthetic feedback posts · 2 fictional platforms · 5 historical model scores
 
 ## Executive summary
 
@@ -62,6 +66,7 @@ Run from the repository root with Python 3.12. No credentials or downloads requi
 python monitor.py
 python run.py
 python -m unittest -v
+python dashboard.py
 ~~~
 
 ### Optional TinyLlama inference
