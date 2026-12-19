@@ -1,8 +1,10 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 04** &nbsp; / &nbsp; Applied AI
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A01** &nbsp; / &nbsp; Applied AI
 
 # Financial Sentiment & Customer Intelligence
 
-**Customer feedback monitoring and large language model (LLM) evaluation for financial news**
+**UPF team study of financial news and an independent customer feedback simulation**
+
+The team benchmark compares five models, including two large language models (LLMs). The separate monitoring example uses synthetic posts. Both analyses belong to A01.
 
 **[Live dashboard ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/)** · [All UPF cases](https://sebguo.github.io/upf-business-analytics/) · [Review queue](results/queue.csv) · [Model scores](historical.csv) · [SQL analysis](sql/monitor.sql)
 
