@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A01** &nbsp; / &nbsp; Applied AI
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A01** &nbsp; / &nbsp; Applied AI &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/a01/) · [Portfolio](https://sebguo.github.io/)
 
 # Financial Sentiment & Customer Intelligence
 
