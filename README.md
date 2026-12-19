@@ -30,6 +30,18 @@ A customer can be bearish about a token and still praise the platform’s suppor
 | Does a generative AI model improve classification? | Compare reported macro F1 across five approaches | [LLM benchmark](scores.svg) · [Ranking SQL](sql/benchmark.sql) |
 
 ## Social listening and brand monitoring
+### Turning community feedback into a review queue
+
+In UK community operations I worked on social listening, customer surveys and support guidance. The survey covered notification channels, support needs, barriers to inviting friends and preferred activities. This influenced the questions in this case. All posts in the monitoring demo are simulated. The university benchmark is a separate exercise.
+
+| Signal | First check | Owner and follow-up |
+|---|---|---|
+| Repeated reports of an inaccessible campaign page | Group duplicates by route, time and device. Reproduce the failure on a clean session. | Product Operations tests the fix and updates the [access guide](https://github.com/SebGuo/global-app-distribution-operations). |
+| Frustration about referral credit | Compare wording, attribution and payout status before inferring sentiment or abuse. | Campaign Operations reconciles the [claim](https://github.com/SebGuo/exchange-growth-analytics/blob/main/referral_review.sql) and clarifies the rule. |
+| A survey preference for one channel | Keep stated preferences separate from observed delivery and response. | The lifecycle team designs a [holdout test](https://github.com/SebGuo/customer-reactivation-analytics) before moving budget. |
+
+This routing table is a proposed manual review step. The SQL demo measures complaint shares and does not perform device diagnosis or identify individual customers.
+
 ### Withdrawal complaints and escalation criteria
 
 **Review Atlas Demo first.** Negative withdrawal feedback rose from 20% to 70% (+50 percentage points). Birch Demo stayed at 20%, and Atlas fees and support showed no increase.
