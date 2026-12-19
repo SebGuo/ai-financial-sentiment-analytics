@@ -1,14 +1,16 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **04** &nbsp; / &nbsp; Applied AI
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 04** &nbsp; / &nbsp; Applied AI
 
 # Financial Sentiment & Customer Intelligence
 
 **Customer feedback monitoring and large language model (LLM) evaluation for financial news**
 
-**[Live dashboard ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/)** · [Review queue](results/queue.csv) · [Model scores](historical.csv) · [SQL analysis](sql/monitor.sql)
+**[Live dashboard ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/)** · [All UPF cases](https://sebguo.github.io/upf-business-analytics/) · [Review queue](results/queue.csv) · [Model scores](historical.csv) · [SQL analysis](sql/monitor.sql)
 
 Which complaints should the operations team investigate first? How should a team choose a sentiment model for financial news?
 
-**Case scope** · 480 synthetic feedback posts · 2 fictional platforms · 5 historical model scores
+**UPF-BSM · Applied AI** · 480 synthetic posts · 2 fictional platforms · 5 historical model scores · Python and SQL
+
+![Financial sentiment and customer feedback](preview.png)
 
 ## Executive summary
 
@@ -54,7 +56,7 @@ The alert covers 7 of 10 posts today versus 14 of 70 last week. Check for duplic
 
 ### Early warning rule and trade-offs
 
-Python creates 480 synthetic, pre-labelled posts across two fictional platforms, three topics and eight days. SQLite calculates a pooled seven-day baseline per platform and topic, excluding today. The illustrative rule requires seven observed days, 70 prior posts, 10 current posts, five negative posts today and a rise of at least 20 percentage points. Missing days suppress alerts. The dashboard shows observed groups on the latest day only. Repeated templates test SQL logic and cannot measure model quality.
+Python creates 480 synthetic, pre-labelled posts across two fictional platforms, three topics and eight days. SQLite calculates a pooled seven-day baseline per platform and topic, excluding today. The illustrative rule requires seven observed days, 70 prior posts, 10 current posts, five negative posts today and a rise of at least 20 percentage points. Missing days suppress alerts. The review queue shows the latest day. The feedback chart covers all eight days. Repeated templates test SQL logic and cannot measure model quality.
 
 Lower thresholds would catch smaller spikes and increase the review workload. To calibrate the rule, compare confirmed incidents caught and messages reviewed per day across several thresholds.
 
@@ -106,3 +108,7 @@ Based on a UPF Barcelona School of Management group assignment by Vanshika, Seba
 Before deployment, compare models on the same held-out items with natural class frequencies. Review bullish-to-bearish reversals separately, inspect ambiguous posts and measure CPU latency. No original posts, private links or teammates' code are distributed.
 
 GitHub language statistics exclude the dashboard template and generated HTML. The [template](view.html) and [Python build](dashboard.py) are available for inspection.
+
+---
+
+Personal portfolio by Sebastian Guo · MSc in Management, Business Analytics · UPF Barcelona School of Management. The school mark identifies the academic context. This is an independent presentation of the work.

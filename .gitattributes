@@ -4,3 +4,5 @@
 
 # Keep hand-written view templates in diffs, outside the analysis language mix.
 /view.html linguist-detectable=false
+
+/scores.svg linguist-generated=true
